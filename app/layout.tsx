@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { env } from "@/infrastructure/config/env";
@@ -17,8 +17,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "App",
-  description: "Next.js + Jotai + Tailwind starter",
+  title: "Mailbook",
+  description: "이메일 영수증 자동 가계부",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "Mailbook",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0066ff",
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
