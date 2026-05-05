@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const BACKEND_URL = process.env.NEXT_INTERNAL_BACKEND_URL ?? "http://localhost:8000";
+const BACKEND_URL = process.env.NEXT_INTERNAL_BACKEND_URL ?? "http://localhost:8002";
 
 const nextConfig: NextConfig = {
   async rewrites() {
